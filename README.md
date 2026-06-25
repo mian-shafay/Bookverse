@@ -4,9 +4,46 @@
 
 ---
 
-## 🌐 Live Preview
+## 📸 Screenshots
 
-> Open `index.html` in your browser to get started.
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/catalog.png" width="380"/><br/>
+      <b>📖 Book Catalog</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/categories.png" width="380"/><br/>
+      <b>🗂️ Categories</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/cart.png" width="380"/><br/>
+      <b>🛒 Cart & Checkout</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/contact.png" width="380"/><br/>
+      <b>📬 Contact Us</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/login.png" width="380"/><br/>
+      <b>🔐 Login</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/signup.png" width="380"/><br/>
+      <b>📝 Sign Up</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="screenshots/about.png" width="380"/><br/>
+      <b>ℹ️ About</b>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -59,18 +96,10 @@ Bookverse/
 ├── js/
 │   └── cart.js             # Cart logic with localStorage
 │
+├── screenshots/            # UI screenshots
+│
 └── assets/
     └── images/             # Book cover images (jpg / webp / jfif)
-        ├── book_1_pic.jpg
-        ├── book_2_pic.jpg
-        ├── book_3_pic.jpg
-        ├── book_4_pic.webp
-        ├── book_5_pic.webp
-        ├── book_6_pic.jpg
-        ├── book_7_pic.webp
-        ├── book_8_pic.jpg
-        ├── book_9_pic.webp
-        └── book_10_pic.jfif
 ```
 
 ---
