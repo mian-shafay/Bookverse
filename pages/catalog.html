@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catalog · Bookverse</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand"><span class="logo" aria-hidden="true"></span><a href="index.html">Bookverse</a></div>
+      <nav aria-label="Primary">
+        <a href="catalog.html" aria-current="page">Catalog</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main container">
+    <section class="section">
+      <h1>All Books</h1>
+      <div class="row" style="margin: 10px 0 18px;">
+        <div class="col" style="max-width: 320px;">
+          <label for="category">Category</label>
+          <select id="category" name="category">
+            <option>All</option>
+            <option>Fiction</option>
+            <option>Non-fiction</option>
+            <option>Sci‑Fi</option>
+            <option>Productivity</option>
+            <option>Nature</option>
+          </select>
+        </div>
+        <div class="col" style="max-width: 320px;">
+          <label for="sort">Sort by</label>
+          <select id="sort" name="sort">
+            <option>Featured</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid">
+        <!-- Repeatable card items -->
+        <article class="card">
+          <a href="book1.html"><img class="cover" src="book 1 pic.jpg" alt="Cover of The Stars Between Us" /></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="book1.html">The Stars Between Us</a></h3>
+            <p class="card-meta">A. Nova · Sci‑Fi</p>
+            <span class="price">1200 PKR</span>
+            <div class="actions">
+              <a class="btn primary add-to-cart" href="#" data-id="book1" data-title="The Stars Between Us" data-price="1200" aria-label="Add The Stars Between Us to cart">Add to Cart</a>
+              <a class="btn" href="book1.html">Details</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a href="book2.html"><img class="cover" src="book 2 pic.jpg" alt="Cover of The Art of Focus" /></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="book2.html">The Art of Focus</a></h3>
+            <p class="card-meta">L. Rivers · Productivity</p>
+            <span class="price">1500 PKR</span>
+            <div class="actions">
+              <a class="btn primary add-to-cart" href="#" data-id="book2" data-title="The Art of Focus" data-price="1500" aria-label="Add The Art of Focus to cart">Add to Cart</a>
+              <a class="btn" href="book2.html">Details</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a href="book3.html"><img class="cover" src="book 3 pic.jpg" alt="Cover of Hidden Gardens" /></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="book3.html">Hidden Gardens</a></h3>
+            <p class="card-meta">M. Vale · Nature</p>
+            <span class="price">1800 PKR</span>
+            <div class="actions">
+              <a class="btn primary add-to-cart" href="#" data-id="book3" data-title="Hidden Gardens" data-price="1800" aria-label="Add Hidden Gardens to cart">Add to Cart</a>
+              <a class="btn" href="book3.html">Details</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a href="book4.html"><img class="cover" src="book 4 pic.webp" alt="Cover of Shadows Over Evermere" /></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="book4.html">Shadows Over Evermere</a></h3>
+            <p class="card-meta">L. Thorne · Fantasy</p>
+            <span class="price">1350 PKR</span>
+            <div class="actions">
+              <a class="btn primary add-to-cart" href="#" data-id="book4" data-title="Shadows Over Evermere" data-price="1350" aria-label="Add Shadows Over Evermere to cart">Add to Cart</a>
+              <a class="btn" href="book4.html">Details</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a href="book5.html"><img class="cover" src="book 5 pic.webp" alt="Cover of Clockwork Garden" /></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="book5.html">Clockwork Garden</a></h3>
+            <p class="card-meta">M. Vale · Steampunk</p>
+            <span class="price">1100 PKR</span>
+            <div class="actions">
+              <a class="btn primary add-to-cart" href="#" data-id="book5" data-title="Clockwork Garden" data-price="1100" aria-label="Add Clockwork Garden to cart">Add to Cart</a>
+              <a class="btn" href="book5.html">Details</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a href="book6.html"><img class="cover" src="book 6 pic.jpg" alt="Cover of Whispers of the Tides" /></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="book6.html">Whispers of the Tides</a></h3>
+            <p class="card-meta">S. Marin · Literary</p>
+            <span class="price">950 PKR</span>
+            <div class="actions">
+              <a class="btn primary add-to-cart" href="#" data-id="book6" data-title="Whispers of the Tides" data-price="950" aria-label="Add Whispers of the Tides to cart">Add to Cart</a>
+              <a class="btn" href="book6.html">Details</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a href="book7.html"><img class="cover" src="book 7 pic.webp" alt="Cover of The Glass Atlas" /></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="book7.html">The Glass Atlas</a></h3>
+            <p class="card-meta">R. Hale · Adventure</p>
+            <span class="price">1250 PKR</span>
+            <div class="actions">
+              <a class="btn primary add-to-cart" href="#" data-id="book7" data-title="The Glass Atlas" data-price="1250" aria-label="Add The Glass Atlas to cart">Add to Cart</a>
+              <a class="btn" href="book7.html">Details</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a href="book8.html"><img class="cover" src="book 8 pic.jpg" alt="Cover of Ink & Ember" /></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="book8.html">Ink & Ember</a></h3>
+            <p class="card-meta">T. Shaw · Historical</p>
+            <span class="price">1450 PKR</span>
+            <div class="actions">
+              <a class="btn primary add-to-cart" href="#" data-id="book8" data-title="Ink & Ember" data-price="1450" aria-label="Add Ink & Ember to cart">Add to Cart</a>
+              <a class="btn" href="book8.html">Details</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a href="book9.html"><img class="length" src="book 9 pic.webp" alt="Cover of City of Echoes" /></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="book9.html">City of Echoes</a></h3>
+            <p class="card-meta">N. Reed · Mystery</p>
+            <span class="price">1180 PKR</span>
+            <div class="actions">
+              <a class="btn primary add-to-cart" href="#" data-id="book9" data-title="City of Echoes" data-price="1180" aria-label="Add City of Echoes to cart">Add to Cart</a>
+              <a class="btn" href="book9.html">Details</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <a href="book10.html"><img class="cover" src="book 10 pic.jfif" alt="Cover of Beyond the Northern Lights" /></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="book10.html">Beyond the Northern Lights</a></h3>
+            <p class="card-meta">E. Kaas · Travel</p>
+            <span class="price">1020 PKR</span>
+            <div class="actions">
+              <a class="btn primary add-to-cart" href="#" data-id="book10" data-title="Beyond the Northern Lights" data-price="1020" aria-label="Add Beyond the Northern Lights to cart">Add to Cart</a>
+              <a class="btn" href="book10.html">Details</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col"><strong>Bookverse</strong></div>
+        <div class="col"><a href="about.html">About</a> · <a href="contact.html">Contact</a></div>
+        <div class="col" style="text-align:right;">&copy; 2025</div>
+      </div>
+    </div>
+  </footer>
+  <script src="cart.js"></script>
+</body>
+</html>

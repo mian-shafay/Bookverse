@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Cart · Bookverse</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand"><span class="logo" aria-hidden="true"></span><a href="index.html">Bookverse</a></div>
+      <nav aria-label="Primary">
+        <a href="catalog.html">Catalog</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" aria-current="page">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main container">
+    <section class="section">
+      <h1>Your Cart</h1>
+      <table id="cart-table" class="table" role="table" aria-label="Shopping cart">
+        <thead>
+          <tr><th scope="col">Item</th><th scope="col">Price</th><th scope="col">Qty</th><th scope="col">Subtotal</th><th scope="col">Actions</th></tr>
+        </thead>
+        <tbody>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row" colspan="4" style="text-align:right;">Total</th>
+            <td id="cart-total">0 PKR</td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <section class="section">
+        <h2>Checkout</h2>
+        <form id="checkout-form" novalidate>
+          <div class="row">
+            <div class="col">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" type="text" placeholder="Enter Name" required />
+            </div>
+            <div class="col">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="Enter Email" required />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col">
+              <label for="address">Address</label>
+              <input id="address" name="address" type="text" placeholder="123 Main St" required />
+            </div>
+            <div class="col">
+              <label for="city">City</label>
+              <input id="city" name="city" type="text" placeholder="Islamabad" required />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col">
+              <label for="card">Card Number</label>
+              <input id="card" name="card" type="text" placeholder="1234 5678 9012 3456" inputmode="numeric" pattern="[0-9 ]{12,19}" required />
+            </div>
+            <div class="col">
+              <label for="exp">Expiry</label>
+              <input id="exp" name="exp" type="text" placeholder="MM/YY" pattern="^(0[1-9]|1[0-2])\/\d{2}$" required />
+            </div>
+            <div class="col" style="max-width:160px;">
+              <label for="cvv">CVV</label>
+              <input id="cvv" name="cvv" type="text" placeholder="123" inputmode="numeric" pattern="\d{3,4}" required />
+            </div>
+          </div>
+          <div class="actions" style="margin-top:14px;">
+            <button type="submit" class="btn primary" aria-label="Place order (demo)">Place Order</button>
+            <a class="btn" href="catalog.html">Continue Shopping</a>
+          </div>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col"><strong>Bookverse</strong></div>
+        <div class="col"><a href="about.html">About</a> · <a href="contact.html">Contact</a></div>
+        <div class="col" style="text-align:right;">&copy; 2025</div>
+      </div>
+    </div>
+  </footer>
+  <script src="cart.js"></script>
+</body>
+</html>

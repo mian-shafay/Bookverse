@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ink & Ember · Bookverse</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Details for Ink & Ember by T. Shaw." />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand"><span class="logo" aria-hidden="true"></span><a href="index.html">Bookverse</a></div>
+      <nav aria-label="Primary">
+        <a href="catalog.html">Catalog</a>
+        <a href="categories.html">Categories</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main container">
+    <nav aria-label="Breadcrumb" style="margin-bottom:12px; color: var(--muted);">
+      <a href="index.html">Home</a> › <a href="catalog.html">Catalog</a> › <span aria-current="page">Ink & Ember</span>
+    </nav>
+
+    <article class="section">
+      <h1>Ink & Ember</h1>
+      <div class="row">
+        <div class="col" style="max-width: 420px;">
+          <img class="cover" src="book 8 pic.jpg" alt="Book cover: Ink & Ember" onerror="this.style.display='none'" />
+        </div>
+        <div class="col">
+          <p class="card-meta">By T. Shaw · Historical · 410 pages</p>
+          <p>
+            From the ashes of a vanished library, a scribe traces
+            a lineage of lost texts and forbidden stories.
+          </p>
+          <p class="price" style="font-size: 22px;">1450 PKR</p>
+          <div class="actions">
+            <a class="btn primary add-to-cart" href="#" data-id="book8" data-title="Ink & Ember" data-price="1450" aria-label="Add Ink & Ember to cart">Add to Cart</a>
+            <a class="btn" href="catalog.html">Back to Catalog</a>
+          </div>
+
+          <section class="section">
+            <h2>Details</h2>
+            <ul>
+              <li>ISBN: 978-1-23456-789-8</li>
+              <li>Publisher: Lantern Books</li>
+              <li>Language: English</li>
+              <li>Format: Paperback</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col"><strong>Bookverse</strong></div>
+        <div class="col"><a href="about.html">About</a> · <a href="contact.html">Contact</a></div>
+        <div class="col" style="text-align:right;">&copy; 2025</div>
+      </div>
+    </div>
+  </footer>
+<script src="cart.js"></script>
+</body>
+ </html>

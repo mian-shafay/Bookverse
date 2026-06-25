@@ -1,0 +1,132 @@
+/* ===== Dark Gradient Theme (Bookverse) ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    min-height: 100vh;
+    color: #e5e7eb;
+    background: radial-gradient(1200px 600px at 10% -10%, #0ea5a555, transparent 40%),
+        radial-gradient(800px 400px at 90% 10%, #22c55e33, transparent 45%),
+        linear-gradient(180deg, #020617, #020617 30%, #020617);
+}
+
+a {
+    text-decoration: none;
+    color: inherit
+}
+
+/* ===== Header ===== */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: linear-gradient(180deg, #020617ee, #020617cc);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid #1f2937;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px 24px
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    font-size: 1.25rem
+}
+
+.brand .logo {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #22d3ee, #34d399);
+}
+
+nav a {
+    margin-left: 22px;
+    font-weight: 500;
+    color: #cbd5f5;
+}
+
+nav a:hover {
+    color: #5eead4
+}
+
+/* ===== Login ===== */
+h1 {
+    max-width: 900px;
+    margin: 48px auto 24px;
+    padding: 0 24px;
+    font-size: 2.2rem;
+}
+
+form {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+form input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #334155;
+    padding: 16px 6px;
+    margin-bottom: 18px;
+    color: #e5e7eb;
+    font-size: 1rem;
+}
+
+form input::placeholder {
+    color: #94a3b8
+}
+
+form input:focus {
+    outline: none;
+    border-bottom-color: #2dd4bf;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.primary {
+    background: linear-gradient(135deg, #22d3ee, #34d399);
+    color: #020617;
+}
+
+.primary:hover {
+    opacity: .9
+}
+
+/* ===== Responsive ===== */
+@media(max-width:768px) {
+    nav {
+        display: none
+    }
+
+    h1 {
+        font-size: 1.8rem
+    }
+}
